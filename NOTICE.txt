@@ -1,0 +1,3 @@
+Hashes and YARA rules from signature-base, https://github.com/Neo23x0/signature-base, by Florian Roth and the
+authors named in each rule. Licensed under the Detection Rule License 1.1,
+https://github.com/Neo23x0/signature-base/blob/master/LICENSE. Only a part of the collection is included.
